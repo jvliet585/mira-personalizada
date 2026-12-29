@@ -1,0 +1,30 @@
+[
+  {
+    "name": "TenZ (Cian Compacta)",
+    "code": "0;s;1;P;c;5;o;0;0l;4;0o;0;0a;1;0f;0;1b;0"
+  },
+  {
+    "name": "Demon1 (Blanca Contorno)",
+    "code": "0;p;0;s;1;P;o;1;f;0;0t;1;0l;3;0o;2;0a;1;0f;0;1b;0"
+  },
+  {
+    "name": "aspas (Blanca Limpia)",
+    "code": "0;P;h;0;0l;4;0o;0;0a;1;0f;0;1b;0"
+  },
+  {
+    "name": "yay (Punto Preciso)",
+    "code": "0;s;1;P;o;1;d;1;z;1;0b;0;1b;0"
+  },
+  {
+    "name": "ScreaM (Punto Cian)",
+    "code": "0;s;1;P;c;5;o;1;d;1;f;0;0t;6;0l;0;0a;1;0f;0;1b;0"
+  },
+  {
+    "name": "Cruz Clásica Verde",
+    "code": "0;P;c;1;h;1;o;1;t;1;0t;2;0l;6;0o;3;0a;1;1b;0"
+  },
+  {
+    "name": "Cruz + Punto Rojo",
+    "code": "0;P;c;7;h;1;o;1;t;1;d;1;z;2;0t;1;0l;4;0o;3;0a;1;1b;0"
+  }
+]
