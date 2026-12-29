@@ -20,7 +20,9 @@ VALORANT_COLORS: Dict[int, str] = {
 class CrosshairConfig:
     """Represents the Primary ('P') crosshair settings from a Valorant code."""
 
+    style: str = "cross"  # "cross", "dot", "circle", "x", "star"
     color: str = "#FFFFFF"
+    outline_color: str = "#000000"
     outlines: bool = True
     outline_opacity: float = 0.5
     outline_thickness: int = 1
